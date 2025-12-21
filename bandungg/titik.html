@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>WebGIS DAS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>WebGIS Karakterisitk Fisik Kota Bandung</h1>
+
+    <div class="menu">
+        <button onclick="bukaPeta('lahan')">Tutupan Lahan</button>
+        <button onclick="bukaPeta('lereng')">Kemiringan Lereng</button>
+        <button onclick="bukaPeta('tanah')">Jenis Tanah</button>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+<style>
+.legend {
+    background: white;
+    padding: 10px;
+    line-height: 18px;
+    color: #333;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    font-size: 13px;
+}
+
+.legend i {
+    width: 18px;
+    height: 18px;
+}
+.legend {
+    background: white;
+    padding: 10px;
+    font-size: 13px;
+    border-radius: 6px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+.color-box {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    border: 1px solid #555;
+    vertical-align: middle;
+}
+
+
+</style>
+

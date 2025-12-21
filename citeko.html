@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Cuaca Citeko</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- ICON -->
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CHART -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- SUNCALC -->
+<script src="https://unpkg.com/suncalc/suncalc.js"></script>
+</head>
+
+<body class="malam">
+
+<!-- NAV -->
+<nav class="top-nav">
+  <a href="index.html">Beranda</a>
+  <a class="active" href="citeko.html">Citeko</a>
+  <a href="bandung.html">Bandung</a>
+  <a href="profile.html">Profil</a>
+</nav>
+
+<div class="container">
+
+<header class="hero">
+  <h1>Citeko, Kabupaten Bogor</h1>
+  <p class="sub">Stasiun: -6.697847 | 106.935074</p>
+  <p id="tanggalLabel" class="tanggal"></p>
+  <p id="waktuRealtime" class="jam"></p>
+
+  <div class="sun-info">
+    Terbit: <b id="sunrise">--:--</b>
+    &nbsp;&nbsp;
+    Terbenam: <b id="sunset">--:--</b>
+  </div>
+</header>
+
+<div class="controls">
+  <input type="date" id="datePicker">
+</div>
+
+<section class="dashboard">
+
+  <div class="hero-temp">
+    <div id="tempC" class="temp-main">-- °C</div>
+    <div id="tempAlt" class="temp-sub">-- °F | -- °R</div>
+  </div>
+
+  <div class="cards">
+    <div class="card"><h4>💧 Kelembapan</h4><div id="hum" class="value">–</div></div>
+    <div class="card"><h4>⚖ Tekanan</h4><div id="pres" class="value">–</div></div>
+    <div class="card"><h4>🌧 Curah Hujan</h4><div id="rain" class="value">–</div></div>
+    <div class="card"><h4>☀ Penyinaran</h4><div id="sun" class="value">–</div></div>
+    <div class="card"><h4>🧪 O₃</h4><div id="o3" class="value">–</div></div>
+    <div class="card"><h4>💨 Angin</h4><div id="wind" class="value">–</div></div>
+  </div>
+
+</section>
+
+<section class="charts">
+  <canvas id="chartTemp"></canvas>
+  <canvas id="chartHum"></canvas>
+  <canvas id="chartPres"></canvas>
+  <canvas id="chartRain"></canvas>
+  <canvas id="chartSun"></canvas>
+  <canvas id="chartO3"></canvas>
+</section>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
