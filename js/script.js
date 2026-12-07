@@ -37,10 +37,29 @@ updateJam();
 
 /* ===== TERBIT & TERBENAM ===== */
 function updateSun(){
-  const t = SunCalc.getTimes(new Date(),LAT,LON);
-  sunrise.innerText = t.sunrise.toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});
-  sunset.innerText  = t.sunset.toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});
+
+  if (typeof SunCalc === "undefined") {
+    console.error("Library SunCalc gagal dimuat!");
+    document.getElementById("sunrise").innerText = "--:--";
+    document.getElementById("sunset").innerText = "--:--";
+    return;
+  }
+
+  const t = SunCalc.getTimes(new Date(), LAT, LON);
+
+  document.getElementById("sunrise").innerText =
+    t.sunrise.toLocaleTimeString("id-ID", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+
+  document.getElementById("sunset").innerText =
+    t.sunset.toLocaleTimeString("id-ID", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
 }
+
 updateSun();
 
 /* ===== LOAD CSV ===== */
